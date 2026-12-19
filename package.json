@@ -1,0 +1,31 @@
+{
+  "name": "ascii",
+  "type": "module",
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "dev": "nodemon src/app.ts",
+    "build": "tsc",
+    "prepare": "husky || true",
+    "format": "npm run format:prettier && npm run format:eslint",
+    "format:prettier": "prettier --write --ignore-unknown .",
+    "format:eslint": "eslint",
+    "docker:build": "docker build -t rg.fr-par.scw.cloud/images-fp1/ascii:latest .",
+    "docker:push": "docker push rg.fr-par.scw.cloud/images-fp1/ascii:latest"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10",
+    "@types/node": "^26",
+    "eslint": "^10",
+    "globals": "^17",
+    "husky": "^9",
+    "jiti": "^2",
+    "nodemon": "^3",
+    "prettier": "^3",
+    "ts-node": "^10",
+    "typescript": "^6",
+    "typescript-eslint": "^8"
+  }
+}
