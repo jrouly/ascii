@@ -1,6 +1,9 @@
-import type { Handler, Interceptor } from "./lib/handler.ts";
-import { loggingInterceptor } from "./lib/interceptors/logging.ts";
-import { runServer } from "./lib/server.ts";
+import {
+  type Handler,
+  type Interceptor,
+  loggingInterceptor,
+  runServer,
+} from "@jrouly.io/lib-http";
 import { Template } from "./template.ts";
 
 const template = Template.load("dickbutt");
