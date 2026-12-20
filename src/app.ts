@@ -12,7 +12,7 @@ const handler: Handler = async (req, res) => {
   res.writeHead(200, {
     "Content-Type": "text/plain; charset=UTF-8",
     "Cache-Control": "no-cache, no-transform",
-    server: template.name,
+    Server: template.name,
   });
   res.flushHeaders();
 
