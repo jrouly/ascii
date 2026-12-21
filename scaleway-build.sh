@@ -7,7 +7,7 @@ rm -rf dist # clear prior build
 npm run build # build app
 
 # prepare dependencies
-cp -r assets package*.json ./dist/
+cp -r src/assets package*.json ./dist/
 pushd ./dist
 NODE_ENV=production npm ci --omit=dev --omit=optional
 popd

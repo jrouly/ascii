@@ -1,8 +1,9 @@
 import * as fs from "node:fs";
+import * as path from "node:path";
 
 export class Template {
   public static load(name: string): Template {
-    const fileName = `assets/${name}.template`;
+    const fileName = path.join(import.meta.dirname, `assets/${name}.template`);
     const content = fs.readFileSync(fileName, { encoding: "utf-8" });
     return new Template(name, content);
   }
