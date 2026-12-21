@@ -13,7 +13,8 @@
     "format:prettier": "prettier --write --ignore-unknown .",
     "format:eslint": "eslint",
     "docker:build": "docker build -t rg.fr-par.scw.cloud/images-fp1/ascii:latest .",
-    "docker:push": "docker push rg.fr-par.scw.cloud/images-fp1/ascii:latest"
+    "docker:push": "docker push rg.fr-par.scw.cloud/images-fp1/ascii:latest",
+    "scaleway:build": "./scaleway-build.sh"
   },
   "devDependencies": {
     "@eslint/js": "^10",
