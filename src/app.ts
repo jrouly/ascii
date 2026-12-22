@@ -1,10 +1,12 @@
 import {
   type Handler,
   type Interceptor,
+  adaptExpressMiddleware,
   loggingInterceptor,
   runServer,
 } from "@jrouly.io/lib-http";
 import { Template } from "./template.ts";
+import helmet from "helmet";
 
 const template = Template.load("dickbutt");
 
@@ -22,7 +24,10 @@ const handler: Handler = async (req, res) => {
   res.end();
 };
 
-const interceptors: Interceptor[] = [loggingInterceptor];
+const interceptors: Interceptor[] = [
+  adaptExpressMiddleware(helmet()),
+  loggingInterceptor,
+];
 
 runServer({
   handler,
